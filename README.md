@@ -132,4 +132,4 @@ in their own repositories, and the renderers are UNLICENSED with all rights rese
 
 ## Status
 
-Version 0.1.0. Author: lavFACTORY.
+Version 0.1.1. Author: lavFACTORY.
