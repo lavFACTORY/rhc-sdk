@@ -1,6 +1,6 @@
 {
   "name": "@lavfactory/rhc-sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Typed viem client for lavFACTORY vaults and PONS v2 adapters on Robinhood Chain",
   "license": "MIT",
   "author": "lavFACTORY",
