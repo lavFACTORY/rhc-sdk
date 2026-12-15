@@ -8,7 +8,8 @@ const LIVE = process.env['LAV_SMOKE'] === '1';
  * These read the chain, so they are off by default. They prove the method names and the decoders against a vault
  * that is deployed, including the renderer that draws its cards.
  */
-describe.runIf(LIVE)('live vault', () => {
+const suite = LIVE ? describe : describe.skip;
+suite('live vault', () => {
   const client = createPublicClient({ chain: robinhood, transport: http() });
   const vault = '0xe0e818223d267f51b9bb2554358cc0ac053f6a8c' as const;
   const tokenId = 1n;
