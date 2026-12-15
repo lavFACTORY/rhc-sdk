@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+* Patch release for npm registry distribution.
+
 ## 0.1.0
 
 * Split by chain into two packages. This one carries Robinhood Chain: LiquidAccountVault and the PONS v2 adapters only.
